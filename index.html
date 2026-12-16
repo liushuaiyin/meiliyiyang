@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>魅力宜阳 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 页头 -->
+<header>
+    <h1>魅力宜阳</h1>
+    <p>洛水之滨 · 李贺故里 · 我的家乡</p>
+</header>
+
+<!-- 导航 -->
+<nav>
+    <ul class="clearfix">
+        <li><a href="index.html" class="current">首页</a></li>
+        <li><a href="intro.html">宜阳简介</a></li>
+        <li><a href="scenery.html">风景名胜</a></li>
+        <li><a href="food.html">特色美食</a></li>
+    </ul>
+</nav>
+
+<!-- 主体 -->
+<main class="clearfix">
+
+    <!-- 正文 -->
+    <article>
+        <h2>欢迎来到宜阳</h2>
+        <p>我的家在河南洛阳宜阳县。宜阳在洛阳西边，洛河从县城中间穿过去，两岸都是公园和楼房。这里历史很久，战国时候做过韩国的都城，唐代诗人李贺也是宜阳人。</p>
+        <p>这个小网站是我做的第一个网站，用来给同学介绍一下我的家乡。一共四个页面，分别写简介、风景和吃的。</p>
+
+        <figure>
+            <img src="images/luohe.jpg" alt="宜阳县城洛河两岸风光" width="640" height="359">
+            <figcaption>洛河穿过宜阳县城</figcaption>
+        </figure>
+
+        <h3>宜阳风光视频</h3>
+        <p>下面这段视频是我在网上找的宜阳航拍宣传片，剪了一小段放在站里，可以看看县城的整体样子。</p>
+        <video controls poster="media/poster.jpg" width="640" height="360">
+            <source src="media/yiyang.mp4" type="video/mp4">
+            你的浏览器不支持 HTML5 视频，请换用新版本浏览器。
+        </video>
+    </article>
+
+    <!-- 侧边栏 -->
+    <aside>
+        <h3>栏目导航</h3>
+        <ul>
+            <li><a href="intro.html">宜阳简介 →</a></li>
+            <li><a href="scenery.html">风景名胜 →</a></li>
+            <li><a href="food.html">特色美食 →</a></li>
+        </ul>
+
+        <h3>给我留言</h3>
+        <form action="#" method="post">
+            <p>
+                <label for="name">姓名：</label>
+                <input type="text" id="name" name="name" placeholder="请输入姓名" required>
+            </p>
+            <p>
+                <label for="mail">邮箱：</label>
+                <input type="email" id="mail" name="mail" placeholder="name@example.com" required>
+            </p>
+            <p>
+                <label for="like">最想了解：</label>
+                <select id="like" name="like">
+                    <option value="scenery">风景</option>
+                    <option value="food">美食</option>
+                    <option value="history">历史</option>
+                </select>
+            </p>
+            <p>
+                <label for="msg">留言内容：</label>
+                <textarea id="msg" name="msg" rows="3" placeholder="写点什么吧"></textarea>
+            </p>
+            <p>
+                <button type="submit">提交</button>
+            </p>
+        </form>
+    </aside>
+
+</main>
+
+<!-- 页脚 -->
+<footer>
+    <p> 家乡宜阳</p>
+</footer>
+
+</body>
+</html>
