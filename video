@@ -39,8 +39,8 @@
 
         <h3>宜阳风光视频</h3>
         <p>下面这段视频是我在网上找的宜阳航拍宣传片，剪了一小段放在站里，可以看看县城的整体样子。</p>
-        <video controls poster="media/poster.jpg" width="640" height="360">
-            <source src="media/yiyang.mp4" type="video/mp4">
+        <video controls poster="/poster.jpg" width="640" height="360">
+            <source src="/yiyang.mp4" type="video/mp4">
             你的浏览器不支持 HTML5 视频，请换用新版本浏览器。
         </video>
     </article>
